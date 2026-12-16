@@ -1,0 +1,51 @@
+{
+ "model": "OPTLT (TLT conviction score: 53 long and 4 short signals)",
+ "asof": "2026-12-15",
+ "published_utc": "2026-12-15T21:00:16Z",
+ "preview": false,
+ "provisional": false,
+ "position": 0.0,
+ "previous": 0.0,
+ "previous_date": "2026-12-14",
+ "previous_since": "2026-12-10",
+ "last_change": {
+  "date": "2026-12-10",
+  "from": 10.0,
+  "to": 0.0
+ },
+ "position_lo": 0.0,
+ "previous_lo": 0.0,
+ "previous_since_lo": "2026-12-10",
+ "last_change_lo": {
+  "date": "2026-12-10",
+  "from": 10.0,
+  "to": 0.0
+ },
+ "parts": {
+  "lt": 0.0,
+  "st": 0.0,
+  "short": -0.0
+ },
+ "signals": {
+  "long": 0,
+  "short": 0
+ },
+ "day": {
+  "model": -0.0,
+  "model_lo": -0.0,
+  "tlt": -0.02,
+  "spx": -1.23
+ },
+ "carried": [],
+ "tlt_close": 82.32,
+ "eom": false,
+ "in_trade": {
+  "long": [],
+  "short": []
+ },
+ "entered": [],
+ "exited": [],
+ "built_utc": "2026-12-15T21:00:27Z",
+ "run_data": "yahoo today",
+ "run": "close"
+}

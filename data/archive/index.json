@@ -1,0 +1,20 @@
+[
+ {
+  "asof": "2026-12-14",
+  "position": 0.0,
+  "previous": 0.0,
+  "day": 0.0,
+  "tlt_day": 0.69,
+  "provisional": false,
+  "published_utc": "2026-12-14T21:00:17Z"
+ },
+ {
+  "asof": "2026-12-15",
+  "position": 0.0,
+  "previous": 0.0,
+  "day": -0.0,
+  "tlt_day": -0.02,
+  "provisional": false,
+  "published_utc": "2026-12-15T21:00:16Z"
+ }
+]
