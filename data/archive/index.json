@@ -16,5 +16,14 @@
   "tlt_day": -0.02,
   "provisional": false,
   "published_utc": "2026-12-15T21:00:16Z"
+ },
+ {
+  "asof": "2026-12-16",
+  "position": 0.0,
+  "previous": 0.0,
+  "day": -0.0,
+  "tlt_day": -0.85,
+  "provisional": false,
+  "published_utc": "2026-12-16T21:00:18Z"
  }
 ]
