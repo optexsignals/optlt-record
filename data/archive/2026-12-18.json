@@ -1,0 +1,80 @@
+{
+ "model": "OPTLT (TLT conviction score: 53 long and 4 short signals)",
+ "asof": "2026-12-18",
+ "published_utc": "2026-12-18T21:00:16Z",
+ "preview": false,
+ "provisional": false,
+ "position": 120.0,
+ "previous": 100.0,
+ "previous_date": "2026-12-17",
+ "previous_since": "2026-12-17",
+ "last_change": {
+  "date": "2026-12-18",
+  "from": 100.0,
+  "to": 120.0
+ },
+ "position_lo": 120.0,
+ "previous_lo": 100.0,
+ "previous_since_lo": "2026-12-17",
+ "last_change_lo": {
+  "date": "2026-12-18",
+  "from": 100.0,
+  "to": 120.0
+ },
+ "parts": {
+  "lt": 0.0,
+  "st": 120.0,
+  "short": 0.0
+ },
+ "signals": {
+  "long": 23,
+  "short": 0
+ },
+ "day": {
+  "model": -0.28,
+  "model_lo": -0.28,
+  "tlt": -0.26,
+  "spx": 1.1
+ },
+ "carried": [],
+ "tlt_close": 80.0452,
+ "eom": false,
+ "in_trade": {
+  "long": [
+   "Down0.75LowIBS",
+   "Down2LowerVol",
+   "GPBarType",
+   "IBSAverage",
+   "RSI50dLow",
+   "SPYSystems2 (vix<20)",
+   "TA TLT Buy Thursday",
+   "TA TLT Buy near EOM",
+   "TA TLT Down on Fri",
+   "TA TLT Extra double down",
+   "TA TLT buy double down thur",
+   "TA TLT buy thursday trending",
+   "TATLT 3 down to low ibs",
+   "TLT Standalone RSIIBSBUY",
+   "ThreeDownDays",
+   "ThreeDownVixBelowMA",
+   "ThuDropFrom20dHigh",
+   "Thursday C<H1 ex Sep/Oct",
+   "Thursday C<H1, prior day <1%",
+   "Thursday C<H1, sell C>H1 or EOM",
+   "TightRange",
+   "TuePuke 4down",
+   "percentR"
+  ],
+  "short": []
+ },
+ "entered": [
+  "Down2LowerVol",
+  "SPYSystems2 (vix<20)",
+  "TA TLT Down on Fri",
+  "TuePuke 4down"
+ ],
+ "exited": [],
+ "built_utc": "2026-12-18T21:00:26Z",
+ "run_data": "yahoo today",
+ "run": "close"
+}
