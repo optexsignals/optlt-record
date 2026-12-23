@@ -65,11 +65,12 @@
  },
  {
   "asof": "2026-12-23",
-  "position": 140.0,
+  "position": 130.0,
   "previous": 120.0,
   "day": -0.14,
   "tlt_day": -0.11,
   "provisional": false,
-  "published_utc": "2026-12-23T21:00:21Z"
+  "published_utc": "2026-12-23T21:00:21Z",
+  "corrected_from": 140.0
  }
 ]

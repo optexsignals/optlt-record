@@ -79,5 +79,35 @@
  "exited": [],
  "built_utc": "2026-12-23T21:00:33Z",
  "run_data": "yahoo today",
- "run": "close"
+ "run": "close",
+ "corrections": [
+  {
+   "utc": "2026-12-23T21:35:33Z",
+   "position": 130.0,
+   "parts": {
+    "lt": 0.0,
+    "st": 130.0,
+    "short": 0.0
+   },
+   "signals": {
+    "long": 26,
+    "short": 0
+   },
+   "run": "final"
+  }
+ ],
+ "correction": {
+  "utc": "2026-12-23T21:35:33Z",
+  "position": 130.0,
+  "parts": {
+   "lt": 0.0,
+   "st": 130.0,
+   "short": 0.0
+  },
+  "signals": {
+   "long": 26,
+   "short": 0
+  },
+  "run": "final"
+ }
 }
